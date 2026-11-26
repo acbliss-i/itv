@@ -1,4 +1,7 @@
-const CUSTOMER_SITES = {
+const CUSTOMER_SITES = {bfzy: {
+    api: 'https://bfzyapi.com/api.php/provide/vod',
+    name: '暴风资源',
+  }，
     qiqi: {
         api: 'https://www.qiqidys.com/api.php/provide/vod',
         name: '七七资源',
